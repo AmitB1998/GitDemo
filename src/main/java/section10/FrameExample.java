@@ -24,5 +24,6 @@ public class FrameExample {
         driver.switchTo().defaultContent();
         
         a.moveToElement(driver.findElement(By.cssSelector("li.dropdown"))).build().perform();
+        System.out.println("KKR won the match");
 	}
 }

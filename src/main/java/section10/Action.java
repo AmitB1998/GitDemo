@@ -25,6 +25,8 @@ public class Action {
 		//act.click(driver.findElement(By.cssSelector("input#twotabsearchtextbox"))).keyDown(Keys.SHIFT).sendKeys("Jhula").doubleClick().build().perform();
 		
 		System.out.println("Code Executed Successfully");
+		System.out.println("Karbo");
+		System.out.println("larbo");
 		
 //		driver.quit();
 	}
@@ -33,5 +35,6 @@ public class Action {
 	
 	public void runCode2() {
 		System.out.println("Code Executed Successfully 2 times");
+		System.out.println("Jitbo");
 	}
 }
