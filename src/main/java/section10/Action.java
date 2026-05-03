@@ -24,6 +24,14 @@ public class Action {
 		
 		//act.click(driver.findElement(By.cssSelector("input#twotabsearchtextbox"))).keyDown(Keys.SHIFT).sendKeys("Jhula").doubleClick().build().perform();
 		
+		System.out.println("Code Executed Successfully");
+		
 //		driver.quit();
+	}
+	
+	@Test
+	
+	public void runCode2() {
+		System.out.println("Code Executed Successfully 2 times");
 	}
 }
